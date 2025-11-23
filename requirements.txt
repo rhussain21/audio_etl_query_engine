@@ -1,0 +1,30 @@
+# Core
+requests
+feedparser
+
+
+# LLMs
+ollama>=0.1.4
+openai>=1.47.0
+langchain>=0.2.11
+langchain-community>=0.2.10
+
+# RAG / Vector DB
+chromadb>=0.5.5
+faiss-cpu>=1.8.0
+
+# Whisper + speech
+torch>=2.3.1
+whispercpp>=0.0.17  # C++ binding
+openai-whisper>=20231117  # PyTorch Whisper
+
+# Optional helpers
+numpy>=1.26.4
+pandas>=2.2.2
+tiktoken>=0.7.0
+
+sentence_transformers
+pydub
+faster_whisper
+duckduckgo-search
+

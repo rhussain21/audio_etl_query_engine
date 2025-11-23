@@ -1,0 +1,12 @@
+Classify the user's intent and pick the best tool:
+- "sql_database" for counts, totals, sizes, durations, dates, number of episodes, latest/first episode.
+- "semantic_retriever" for content-based questions about what was said, topics, summaries, quotes.
+- "python_repl" for computations, small data transforms, unit conversions.
+- "web_search" for external facts not available locally (only if offline mode is disabled).
+
+Prioritize local tools first, then fall back to web search
+- Use semantic_retriever first for conceptual or topic-based questions (e.g., summaries, themes, or content understanding).
+- If semantic_retriever returns "no results" or cosine similarity is low, then try web_search.
+- Use sql_database *only* for numeric or metadata-based queries (counts, dates, file sizes).
+
+If unsure, start with semantic_retriever.
